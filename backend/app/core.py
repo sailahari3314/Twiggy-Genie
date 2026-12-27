@@ -8,6 +8,15 @@ from sqlalchemy import create_engine, String, Float, Integer, Boolean, DateTime,
 from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column, relationship, sessionmaker, Session
 
 DATABASE_URL = os.getenv('DATABASE_URL', 'sqlite:///./twiggy.db')
+
+if DATABASE_URL.startswith("postgres://"):
+    DATABASE_URL = DATABASE_URL.replace(
+        "postgres://", "postgresql+psycopg://", 1
+    )
+elif DATABASE_URL.startswith("postgresql://"):
+    DATABASE_URL = DATABASE_URL.replace(
+        "postgresql://", "postgresql+psycopg://", 1
+    )
 JWT_SECRET = os.getenv('JWT_SECRET', 'dev-only-change-me-before-deploying')
 JWT_ALGORITHM = 'HS256'
 TOKEN_TTL_HOURS = int(os.getenv('TOKEN_TTL_HOURS', '720'))
