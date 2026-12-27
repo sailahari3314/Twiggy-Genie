@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "twiggy-genie": {
+      "url": "http://localhost:8001/mcp",
+      "headers": {
+        "Authorization": "Bearer REPLACE_WITH_USER_EVAL_OR_LOGIN_TOKEN"
+      }
+    }
+  }
+}

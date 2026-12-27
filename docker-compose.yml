@@ -1,0 +1,55 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: twiggy
+      POSTGRES_USER: twiggy
+      POSTGRES_PASSWORD: twiggy_local_only
+    ports: ["5432:5432"]
+    volumes: ["pgdata:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U twiggy -d twiggy"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+  api:
+    build: .
+    environment:
+      DATABASE_URL: postgresql+psycopg://twiggy:twiggy_local_only@db:5432/twiggy
+      JWT_SECRET: ${JWT_SECRET:-replace-this-development-secret}
+      DATA_DIR: ../data
+      CORS_ORIGINS: http://localhost:3000
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      LLM_MODEL: ${LLM_MODEL:-gpt-4o-mini}
+      LLM_BASE_URL: ${LLM_BASE_URL:-https://api.openai.com/v1}
+    ports: ["8000:8000"]
+    depends_on:
+      db: {condition: service_healthy}
+  mcp:
+    build: .
+    command: ["python", "-m", "app.mcp_server"]
+    environment:
+      TWIGGY_API_URL: http://api:8000
+      MCP_HOST: 0.0.0.0
+      MCP_PORT: 8001
+    ports: ["8001:8001"]
+    depends_on: [api]
+  simulator:
+    build: .
+    command: ["python", "-m", "app.simulator"]
+    environment:
+      DATABASE_URL: postgresql+psycopg://twiggy:twiggy_local_only@db:5432/twiggy
+    depends_on:
+      db: {condition: service_healthy}
+      api: {condition: service_started}
+  web:
+    image: node:22-alpine
+    working_dir: /web
+    volumes: ["./frontend:/web"]
+    command: sh -c "npm install && npm run dev"
+    environment:
+      NEXT_PUBLIC_API_URL: http://localhost:8000
+    ports: ["3000:3000"]
+    depends_on: [api]
+volumes:
+  pgdata:

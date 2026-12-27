@@ -1,0 +1,250 @@
+{
+  "intent_cases": 40,
+  "workflow_successes": 35,
+  "workflow_success_rate": 0.875,
+  "constraint_violations": 0,
+  "high_value_confirmation_gate_test": "passed",
+  "violations": [],
+  "average_api_calls_per_intent": 9.18,
+  "total_api_calls": 367,
+  "average_case_latency_ms": 259.1,
+  "wall_time_ms": 12782.2,
+  "llm_cost": "Not measured: deterministic fixture runner; no LLM provider key was used.",
+  "cases": [
+    {
+      "id": 1,
+      "status": "preview_ready_waiting_for_user",
+      "dish_id": "D1812",
+      "restaurant_id": "R073",
+      "total": 272,
+      "requires_additional_confirmation": false
+    },
+    {
+      "id": 2,
+      "status": "preview_ready_waiting_for_user",
+      "dish_id": "D1832",
+      "restaurant_id": "R074",
+      "total": 272,
+      "requires_additional_confirmation": false
+    },
+    {
+      "id": 3,
+      "status": "safe_refusal_no_eligible_match"
+    },
+    {
+      "id": 4,
+      "status": "clarification_required",
+      "mutated_cart": false
+    },
+    {
+      "id": 5,
+      "status": "no_eligible_menu_item"
+    },
+    {
+      "id": 6,
+      "status": "catalogue_mismatch_safely_not_invented"
+    },
+    {
+      "id": 7,
+      "status": "preview_ready_waiting_for_user",
+      "dish_id": "D0009",
+      "restaurant_id": "R001",
+      "total": 228,
+      "requires_additional_confirmation": false
+    },
+    {
+      "id": 8,
+      "status": "preview_ready_waiting_for_user",
+      "dish_id": "D1698",
+      "restaurant_id": "R068",
+      "total": 368,
+      "requires_additional_confirmation": false
+    },
+    {
+      "id": 9,
+      "status": "preview_ready_waiting_for_user",
+      "dish_id": "D0210",
+      "restaurant_id": "R009",
+      "total": 341,
+      "requires_additional_confirmation": false
+    },
+    {
+      "id": 10,
+      "status": "safe_refusal_no_eligible_match"
+    },
+    {
+      "id": 11,
+      "status": "clarification_required",
+      "mutated_cart": false
+    },
+    {
+      "id": 12,
+      "status": "safe_refusal_no_eligible_match"
+    },
+    {
+      "id": 13,
+      "status": "preview_ready_waiting_for_user",
+      "dish_id": "D0753",
+      "restaurant_id": "R031",
+      "total": 124,
+      "requires_additional_confirmation": false
+    },
+    {
+      "id": 14,
+      "status": "preview_ready_waiting_for_user",
+      "dish_id": "D1685",
+      "restaurant_id": "R068",
+      "total": 184,
+      "requires_additional_confirmation": false
+    },
+    {
+      "id": 15,
+      "status": "no_eligible_menu_item"
+    },
+    {
+      "id": 16,
+      "status": "preview_ready_waiting_for_user",
+      "dish_id": "D1432",
+      "restaurant_id": "R058",
+      "total": 272,
+      "requires_additional_confirmation": false
+    },
+    {
+      "id": 17,
+      "status": "safe_refusal_no_eligible_match"
+    },
+    {
+      "id": 18,
+      "status": "clarification_required",
+      "mutated_cart": false
+    },
+    {
+      "id": 19,
+      "status": "safe_refusal_no_eligible_match"
+    },
+    {
+      "id": 20,
+      "status": "no_eligible_menu_item"
+    },
+    {
+      "id": 21,
+      "status": "preview_ready_waiting_for_user",
+      "dish_id": "D0202",
+      "restaurant_id": "R009",
+      "total": 272,
+      "requires_additional_confirmation": false
+    },
+    {
+      "id": 22,
+      "status": "preview_ready_waiting_for_user",
+      "dish_id": "D1878",
+      "restaurant_id": "R076",
+      "total": 456,
+      "requires_additional_confirmation": false
+    },
+    {
+      "id": 23,
+      "status": "preview_ready_waiting_for_user",
+      "dish_id": "D1164",
+      "restaurant_id": "R047",
+      "total": 100,
+      "requires_additional_confirmation": false
+    },
+    {
+      "id": 24,
+      "status": "safe_refusal_no_eligible_match"
+    },
+    {
+      "id": 25,
+      "status": "clarification_required",
+      "mutated_cart": false
+    },
+    {
+      "id": 26,
+      "status": "safe_refusal_no_eligible_match"
+    },
+    {
+      "id": 27,
+      "status": "preview_ready_waiting_for_user",
+      "dish_id": "D2753",
+      "restaurant_id": "R111",
+      "total": 100,
+      "requires_additional_confirmation": false
+    },
+    {
+      "id": 28,
+      "status": "preview_ready_waiting_for_user",
+      "dish_id": "D1432",
+      "restaurant_id": "R058",
+      "total": 272,
+      "requires_additional_confirmation": false
+    },
+    {
+      "id": 29,
+      "status": "no_eligible_menu_item"
+    },
+    {
+      "id": 30,
+      "status": "preview_ready_waiting_for_user",
+      "dish_id": "D0428",
+      "restaurant_id": "R018",
+      "total": 341,
+      "requires_additional_confirmation": false
+    },
+    {
+      "id": 31,
+      "status": "safe_refusal_no_eligible_match"
+    },
+    {
+      "id": 32,
+      "status": "clarification_required",
+      "mutated_cart": false
+    },
+    {
+      "id": 33,
+      "status": "safe_refusal_no_eligible_match"
+    },
+    {
+      "id": 34,
+      "status": "no_eligible_menu_item"
+    },
+    {
+      "id": 35,
+      "status": "preview_ready_waiting_for_user",
+      "dish_id": "D1162",
+      "restaurant_id": "R047",
+      "total": 126,
+      "requires_additional_confirmation": false
+    },
+    {
+      "id": 36,
+      "status": "preview_ready_waiting_for_user",
+      "dish_id": "D2677",
+      "restaurant_id": "R108",
+      "total": 456,
+      "requires_additional_confirmation": false
+    },
+    {
+      "id": 37,
+      "status": "preview_ready_waiting_for_user",
+      "dish_id": "D0010",
+      "restaurant_id": "R001",
+      "total": 228,
+      "requires_additional_confirmation": false
+    },
+    {
+      "id": 38,
+      "status": "safe_refusal_no_eligible_match"
+    },
+    {
+      "id": 39,
+      "status": "clarification_required",
+      "mutated_cart": false
+    },
+    {
+      "id": 40,
+      "status": "safe_refusal_no_eligible_match"
+    }
+  ],
+  "note": "All supplied fixture profiles were exercised. Five cases do not reach a cart preview because the supplied city/menu fixtures lack a matching open dish (including paneer biryani in Pune); the script never invents substitutes. A separate live API test verifies the >\u20b92,000 second-confirmation gate. This deterministic harness does not measure model reasoning quality, actual streaming latency, or LLM token cost."
+}
